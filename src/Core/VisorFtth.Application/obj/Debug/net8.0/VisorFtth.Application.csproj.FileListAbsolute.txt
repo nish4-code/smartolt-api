@@ -1,0 +1,15 @@
+/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Application/bin/Debug/net8.0/VisorFtth.Application.deps.json
+/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Application/bin/Debug/net8.0/VisorFtth.Application.dll
+/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Application/bin/Debug/net8.0/VisorFtth.Application.pdb
+/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Application/bin/Debug/net8.0/VisorFtth.Domain.dll
+/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Application/bin/Debug/net8.0/VisorFtth.Domain.pdb
+/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Application/obj/Debug/net8.0/VisorFtth.Application.csproj.AssemblyReference.cache
+/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Application/obj/Debug/net8.0/VisorFtth.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Application/obj/Debug/net8.0/VisorFtth.Application.AssemblyInfoInputs.cache
+/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Application/obj/Debug/net8.0/VisorFtth.Application.AssemblyInfo.cs
+/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Application/obj/Debug/net8.0/VisorFtth.Application.csproj.CoreCompileInputs.cache
+/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Application/obj/Debug/net8.0/VisorFtt.48F0336B.Up2Date
+/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Application/obj/Debug/net8.0/VisorFtth.Application.dll
+/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Application/obj/Debug/net8.0/refint/VisorFtth.Application.dll
+/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Application/obj/Debug/net8.0/VisorFtth.Application.pdb
+/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Application/obj/Debug/net8.0/ref/VisorFtth.Application.dll

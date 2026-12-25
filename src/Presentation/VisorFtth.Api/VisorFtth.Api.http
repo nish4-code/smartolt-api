@@ -1,0 +1,6 @@
+@VisorFtth.Api_HostAddress = http://localhost:5159
+
+GET {{VisorFtth.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

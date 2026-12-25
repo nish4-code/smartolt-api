@@ -1,0 +1,42 @@
+services:
+  postgres:
+    image: postgis/postgis:16-3.4-alpine
+    container_name: visor-ftth-postgis
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-visor_ftth}
+      POSTGRES_USER: ${POSTGRES_USER:-visor_ftth}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Define POSTGRES_PASSWORD in .env}
+    volumes:
+      - postgis_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-visor_ftth} -d ${POSTGRES_DB:-visor_ftth}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: visor-ftth-api
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:5159:5159"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ASPNETCORE_URLS: http://+:5159
+      ConnectionStrings__DefaultConnection: Host=postgres;Port=5432;Database=${POSTGRES_DB:-visor_ftth};Username=${POSTGRES_USER:-visor_ftth};Password=${POSTGRES_PASSWORD:?Define POSTGRES_PASSWORD in .env}
+      Security__EncryptionSeed: ${ENCRYPTION_SEED:?Define ENCRYPTION_SEED in .env}
+      Security__JwtSigningKey: ${JWT_SIGNING_KEY:?Define JWT_SIGNING_KEY in .env}
+      Cors__AllowedOrigins__0: ${CORS_ALLOWED_ORIGIN:?Define CORS_ALLOWED_ORIGIN in .env}
+      Storage__UploadsPath: /var/lib/visor-ftth/uploads
+    volumes:
+      - field_uploads:/var/lib/visor-ftth/uploads
+
+volumes:
+  postgis_data:
+  field_uploads:

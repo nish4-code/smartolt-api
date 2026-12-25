@@ -1,0 +1,128 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Application/VisorFtth.Application.csproj": {}
+  },
+  "projects": {
+    "/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Application/VisorFtth.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Application/VisorFtth.Application.csproj",
+        "projectName": "VisorFtth.Application",
+        "projectPath": "/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Application/VisorFtth.Application.csproj",
+        "packagesPath": "/home/r2d2/.nuget/packages/",
+        "outputPath": "/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/r2d2/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Domain/VisorFtth.Domain.csproj": {
+                "projectPath": "/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Domain/VisorFtth.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/home/r2d2/.dotnet/sdk/8.0.428/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Domain/VisorFtth.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Domain/VisorFtth.Domain.csproj",
+        "projectName": "VisorFtth.Domain",
+        "projectPath": "/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Domain/VisorFtth.Domain.csproj",
+        "packagesPath": "/home/r2d2/.nuget/packages/",
+        "outputPath": "/home/r2d2/Documents/vesla/smartolt/backend/src/Core/VisorFtth.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/r2d2/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/home/r2d2/.dotnet/sdk/8.0.428/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
